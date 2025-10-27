@@ -1,0 +1,281 @@
+.container {
+  width: 100%;
+  max-width: 65em;
+  margin: 0 auto;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  margin-bottom: 4em;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  color: var(--white);
+  margin: 0 0 0.5em;
+  line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2em;
+  }
+}
+
+.heroSubhead {
+  font-size: 1.25em;
+  color: var(--white);
+  line-height: 1.6;
+  margin: 0 0 2em;
+  max-width: 50em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.heroCtas {
+  display: flex;
+  gap: 1em;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.secondaryButton {
+  color: var(--white);
+  padding: 0.75em 1.5em;
+  border-radius: 3em;
+  border: 2px solid var(--white);
+  background: transparent;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: background 0.15s, color 0.15s;
+  cursor: pointer;
+}
+
+.secondaryButton:hover {
+  background: var(--white);
+  color: var(--blue);
+}
+
+/* How It Works */
+.howItWorks {
+  margin-bottom: 4em;
+}
+
+.howItWorks h2 {
+  text-align: center;
+  font-size: 2em;
+  color: var(--white);
+  margin: 0 0 2em;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2em;
+}
+
+.step {
+  background: var(--white);
+  padding: 2em;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.stepNumber {
+  width: 3em;
+  height: 3em;
+  border-radius: 50%;
+  background: var(--coral);
+  color: var(--grey);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 0 auto 1em;
+}
+
+.step h3 {
+  font-size: 1.25em;
+  color: var(--blue);
+  margin: 0 0 0.5em;
+}
+
+.step p {
+  font-size: 1em;
+  color: var(--grey);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Expertise & Categories */
+.expertise {
+  margin-bottom: 4em;
+}
+
+.expertise h2 {
+  text-align: center;
+  font-size: 2em;
+  color: var(--white);
+  margin: 0 0 0.5em;
+}
+
+.expertiseIntro {
+  text-align: center;
+  font-size: 1.1em;
+  color: var(--white);
+  margin: 0 0 2em;
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75em;
+  justify-content: center;
+}
+
+.categoryPill {
+  background: var(--white);
+  color: var(--blue);
+  padding: 0.6em 1.2em;
+  border-radius: 2em;
+  font-weight: 600;
+  font-size: 1em;
+  transition: background 0.15s, color 0.15s;
+}
+
+.categoryPill:hover {
+  background: var(--coral);
+  color: var(--grey);
+}
+
+/* Proof & Trust */
+.proof {
+  margin-bottom: 4em;
+}
+
+.proof h2 {
+  text-align: center;
+  font-size: 2em;
+  color: var(--white);
+  margin: 0 0 2em;
+}
+
+.proofPoints {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5em;
+}
+
+.proofPoint {
+  background: var(--white);
+  padding: 1.5em;
+  border-radius: 10px;
+  display: flex;
+  gap: 1em;
+  align-items: flex-start;
+}
+
+.proofPoint svg {
+  flex-shrink: 0;
+  margin-top: 0.25em;
+}
+
+.proofPoint h3 {
+  font-size: 1.15em;
+  color: var(--blue);
+  margin: 0 0 0.25em;
+}
+
+.proofPoint p {
+  font-size: 1em;
+  color: var(--grey);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* CTA Block */
+.ctaBlock {
+  text-align: center;
+  background: var(--white);
+  padding: 3em 2em;
+  border-radius: 10px;
+  margin-bottom: 4em;
+}
+
+.ctaBlock h2 {
+  font-size: 2em;
+  color: var(--blue);
+  margin: 0 0 0.5em;
+}
+
+.ctaBlock p {
+  font-size: 1.1em;
+  color: var(--grey);
+  margin: 0 0 1.5em;
+  line-height: 1.6;
+}
+
+/* FAQ */
+.faq {
+  margin-bottom: 4em;
+}
+
+.faq h2 {
+  text-align: center;
+  font-size: 2em;
+  color: var(--white);
+  margin: 0 0 2em;
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.faqItem {
+  background: var(--white);
+  padding: 1.5em;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.faqItem summary {
+  font-size: 1.15em;
+  font-weight: 600;
+  color: var(--blue);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faqItem summary::-webkit-details-marker {
+  display: none;
+}
+
+.faqItem summary::after {
+  content: '+';
+  font-size: 1.5em;
+  font-weight: normal;
+  color: var(--coral);
+  transition: transform 0.2s;
+}
+
+.faqItem[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.faqItem p {
+  font-size: 1em;
+  color: var(--grey);
+  line-height: 1.6;
+  margin: 1em 0 0;
+  padding-top: 1em;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
